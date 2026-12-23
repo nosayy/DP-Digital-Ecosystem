@@ -1,0 +1,602 @@
+window.DP_CATALOG = [
+  {
+    "id": "DP-001",
+    "category": "Prémiové weby",
+    "name": "Firemný web",
+    "status": "planned"
+  },
+  {
+    "id": "DP-002",
+    "category": "Prémiové weby",
+    "name": "Reštaurácia",
+    "status": "planned"
+  },
+  {
+    "id": "DP-003",
+    "category": "Prémiové weby",
+    "name": "Reality",
+    "status": "planned"
+  },
+  {
+    "id": "DP-004",
+    "category": "Prémiové weby",
+    "name": "E-shop",
+    "status": "planned"
+  },
+  {
+    "id": "DP-005",
+    "category": "Prémiové weby",
+    "name": "Portfólio",
+    "status": "planned"
+  },
+  {
+    "id": "DP-006",
+    "category": "Animácie",
+    "name": "3D logo",
+    "status": "planned"
+  },
+  {
+    "id": "DP-007",
+    "category": "Animácie",
+    "name": "Častice",
+    "status": "planned"
+  },
+  {
+    "id": "DP-008",
+    "category": "Animácie",
+    "name": "Tekutý kov",
+    "status": "planned"
+  },
+  {
+    "id": "DP-009",
+    "category": "Animácie",
+    "name": "Scrollytelling",
+    "status": "planned"
+  },
+  {
+    "id": "DP-010",
+    "category": "Animácie",
+    "name": "Filmové intro",
+    "status": "planned"
+  },
+  {
+    "id": "DP-011",
+    "category": "3D",
+    "name": "Showroom",
+    "status": "planned"
+  },
+  {
+    "id": "DP-012",
+    "category": "3D",
+    "name": "Pergola",
+    "status": "planned"
+  },
+  {
+    "id": "DP-013",
+    "category": "3D",
+    "name": "Automobil",
+    "status": "planned"
+  },
+  {
+    "id": "DP-014",
+    "category": "3D",
+    "name": "Rozložený produkt",
+    "status": "planned"
+  },
+  {
+    "id": "DP-015",
+    "category": "3D",
+    "name": "Budova",
+    "status": "planned"
+  },
+  {
+    "id": "DP-016",
+    "category": "Interaktívna grafika",
+    "name": "Pred a po",
+    "status": "planned"
+  },
+  {
+    "id": "DP-017",
+    "category": "Interaktívna grafika",
+    "name": "Mapa",
+    "status": "planned"
+  },
+  {
+    "id": "DP-018",
+    "category": "Interaktívna grafika",
+    "name": "Časová os",
+    "status": "planned"
+  },
+  {
+    "id": "DP-019",
+    "category": "Interaktívna grafika",
+    "name": "Infografika",
+    "status": "planned"
+  },
+  {
+    "id": "DP-020",
+    "category": "Interaktívna grafika",
+    "name": "Diagram",
+    "status": "planned"
+  },
+  {
+    "id": "DP-021",
+    "category": "Kalkulačky",
+    "name": "Oplotenie",
+    "status": "planned"
+  },
+  {
+    "id": "DP-022",
+    "category": "Kalkulačky",
+    "name": "Terasa",
+    "status": "planned"
+  },
+  {
+    "id": "DP-023",
+    "category": "Kalkulačky",
+    "name": "Solár",
+    "status": "planned"
+  },
+  {
+    "id": "DP-024",
+    "category": "Kalkulačky",
+    "name": "Stavba",
+    "status": "planned"
+  },
+  {
+    "id": "DP-025",
+    "category": "Kalkulačky",
+    "name": "Cenová ponuka",
+    "status": "planned"
+  },
+  {
+    "id": "DP-026",
+    "category": "Konfigurátory",
+    "name": "Kuchyňa",
+    "status": "planned"
+  },
+  {
+    "id": "DP-027",
+    "category": "Konfigurátory",
+    "name": "Nábytok",
+    "status": "planned"
+  },
+  {
+    "id": "DP-028",
+    "category": "Konfigurátory",
+    "name": "Auto",
+    "status": "planned"
+  },
+  {
+    "id": "DP-029",
+    "category": "Konfigurátory",
+    "name": "Okná",
+    "status": "planned"
+  },
+  {
+    "id": "DP-030",
+    "category": "Konfigurátory",
+    "name": "Záhrada",
+    "status": "planned"
+  },
+  {
+    "id": "DP-031",
+    "category": "Personalizácia",
+    "name": "Plyšáky",
+    "status": "planned"
+  },
+  {
+    "id": "DP-032",
+    "category": "Personalizácia",
+    "name": "Tričká",
+    "status": "planned"
+  },
+  {
+    "id": "DP-033",
+    "category": "Personalizácia",
+    "name": "Gravírovanie",
+    "status": "planned"
+  },
+  {
+    "id": "DP-034",
+    "category": "Personalizácia",
+    "name": "Pozvánky",
+    "status": "planned"
+  },
+  {
+    "id": "DP-035",
+    "category": "Personalizácia",
+    "name": "Darčeky",
+    "status": "planned"
+  },
+  {
+    "id": "DP-036",
+    "category": "Predaj",
+    "name": "Katalóg",
+    "status": "planned"
+  },
+  {
+    "id": "DP-037",
+    "category": "Predaj",
+    "name": "Porovnanie",
+    "status": "planned"
+  },
+  {
+    "id": "DP-038",
+    "category": "Predaj",
+    "name": "Odporúčania",
+    "status": "planned"
+  },
+  {
+    "id": "DP-039",
+    "category": "Predaj",
+    "name": "Vernosť",
+    "status": "planned"
+  },
+  {
+    "id": "DP-040",
+    "category": "Predaj",
+    "name": "Košík",
+    "status": "planned"
+  },
+  {
+    "id": "DP-041",
+    "category": "CRM",
+    "name": "Klienti",
+    "status": "planned"
+  },
+  {
+    "id": "DP-042",
+    "category": "CRM",
+    "name": "Predaj",
+    "status": "planned"
+  },
+  {
+    "id": "DP-043",
+    "category": "CRM",
+    "name": "Kontakty",
+    "status": "planned"
+  },
+  {
+    "id": "DP-044",
+    "category": "CRM",
+    "name": "Zákazky",
+    "status": "planned"
+  },
+  {
+    "id": "DP-045",
+    "category": "CRM",
+    "name": "Komunikácia",
+    "status": "planned"
+  },
+  {
+    "id": "DP-046",
+    "category": "Interné nástroje",
+    "name": "Sklad",
+    "status": "planned"
+  },
+  {
+    "id": "DP-047",
+    "category": "Interné nástroje",
+    "name": "Majetok",
+    "status": "planned"
+  },
+  {
+    "id": "DP-048",
+    "category": "Interné nástroje",
+    "name": "Dochádzka",
+    "status": "planned"
+  },
+  {
+    "id": "DP-049",
+    "category": "Interné nástroje",
+    "name": "Úlohy",
+    "status": "planned"
+  },
+  {
+    "id": "DP-050",
+    "category": "Interné nástroje",
+    "name": "Výroba",
+    "status": "planned"
+  },
+  {
+    "id": "DP-051",
+    "category": "Automatizácia",
+    "name": "PDF",
+    "status": "planned"
+  },
+  {
+    "id": "DP-052",
+    "category": "Automatizácia",
+    "name": "Email",
+    "status": "planned"
+  },
+  {
+    "id": "DP-053",
+    "category": "Automatizácia",
+    "name": "Objednávky",
+    "status": "planned"
+  },
+  {
+    "id": "DP-054",
+    "category": "Automatizácia",
+    "name": "Schvaľovanie",
+    "status": "planned"
+  },
+  {
+    "id": "DP-055",
+    "category": "Automatizácia",
+    "name": "Reporty",
+    "status": "planned"
+  },
+  {
+    "id": "DP-056",
+    "category": "Dashboardy",
+    "name": "Tržby",
+    "status": "planned"
+  },
+  {
+    "id": "DP-057",
+    "category": "Dashboardy",
+    "name": "Náklady",
+    "status": "planned"
+  },
+  {
+    "id": "DP-058",
+    "category": "Dashboardy",
+    "name": "Produkcia",
+    "status": "planned"
+  },
+  {
+    "id": "DP-059",
+    "category": "Dashboardy",
+    "name": "Návštevnosť",
+    "status": "planned"
+  },
+  {
+    "id": "DP-060",
+    "category": "Dashboardy",
+    "name": "Ziskovosť",
+    "status": "planned"
+  },
+  {
+    "id": "DP-061",
+    "category": "AI",
+    "name": "Chatbot",
+    "status": "planned"
+  },
+  {
+    "id": "DP-062",
+    "category": "AI",
+    "name": "Dokumenty",
+    "status": "planned"
+  },
+  {
+    "id": "DP-063",
+    "category": "AI",
+    "name": "Hlas",
+    "status": "planned"
+  },
+  {
+    "id": "DP-064",
+    "category": "AI",
+    "name": "Obraz",
+    "status": "planned"
+  },
+  {
+    "id": "DP-065",
+    "category": "AI",
+    "name": "Odporúčania AI",
+    "status": "planned"
+  },
+  {
+    "id": "DP-066",
+    "category": "AR/VR",
+    "name": "Nábytok AR",
+    "status": "planned"
+  },
+  {
+    "id": "DP-067",
+    "category": "AR/VR",
+    "name": "Prehliadka",
+    "status": "planned"
+  },
+  {
+    "id": "DP-068",
+    "category": "AR/VR",
+    "name": "Produkt AR",
+    "status": "planned"
+  },
+  {
+    "id": "DP-069",
+    "category": "AR/VR",
+    "name": "Showroom VR",
+    "status": "planned"
+  },
+  {
+    "id": "DP-070",
+    "category": "AR/VR",
+    "name": "Prezentácia",
+    "status": "planned"
+  },
+  {
+    "id": "DP-071",
+    "category": "Editory",
+    "name": "Pôdorys",
+    "status": "planned"
+  },
+  {
+    "id": "DP-072",
+    "category": "Editory",
+    "name": "Záhrada editor",
+    "status": "planned"
+  },
+  {
+    "id": "DP-073",
+    "category": "Editory",
+    "name": "Grafika",
+    "status": "planned"
+  },
+  {
+    "id": "DP-074",
+    "category": "Editory",
+    "name": "3D návrh",
+    "status": "planned"
+  },
+  {
+    "id": "DP-075",
+    "category": "Editory",
+    "name": "Web editor",
+    "status": "planned"
+  },
+  {
+    "id": "DP-076",
+    "category": "Simulácie",
+    "name": "Energia",
+    "status": "planned"
+  },
+  {
+    "id": "DP-077",
+    "category": "Simulácie",
+    "name": "Voda",
+    "status": "planned"
+  },
+  {
+    "id": "DP-078",
+    "category": "Simulácie",
+    "name": "Mechanizmy",
+    "status": "planned"
+  },
+  {
+    "id": "DP-079",
+    "category": "Simulácie",
+    "name": "Výroba simulácia",
+    "status": "planned"
+  },
+  {
+    "id": "DP-080",
+    "category": "Simulácie",
+    "name": "Fyzika",
+    "status": "planned"
+  },
+  {
+    "id": "DP-081",
+    "category": "PWA",
+    "name": "Offline poznámky",
+    "status": "planned"
+  },
+  {
+    "id": "DP-082",
+    "category": "PWA",
+    "name": "Evidencia",
+    "status": "planned"
+  },
+  {
+    "id": "DP-083",
+    "category": "PWA",
+    "name": "Úlohy PWA",
+    "status": "planned"
+  },
+  {
+    "id": "DP-084",
+    "category": "PWA",
+    "name": "Sklad PWA",
+    "status": "planned"
+  },
+  {
+    "id": "DP-085",
+    "category": "PWA",
+    "name": "Servis",
+    "status": "planned"
+  },
+  {
+    "id": "DP-086",
+    "category": "Rezervácie",
+    "name": "Hotel",
+    "status": "planned"
+  },
+  {
+    "id": "DP-087",
+    "category": "Rezervácie",
+    "name": "Salón",
+    "status": "planned"
+  },
+  {
+    "id": "DP-088",
+    "category": "Rezervácie",
+    "name": "Autoservis",
+    "status": "planned"
+  },
+  {
+    "id": "DP-089",
+    "category": "Rezervácie",
+    "name": "Reštaurácia rezervácie",
+    "status": "planned"
+  },
+  {
+    "id": "DP-090",
+    "category": "Rezervácie",
+    "name": "Služby",
+    "status": "planned"
+  },
+  {
+    "id": "DP-091",
+    "category": "Gamifikácia",
+    "name": "Kvíz",
+    "status": "planned"
+  },
+  {
+    "id": "DP-092",
+    "category": "Gamifikácia",
+    "name": "Súťaž",
+    "status": "planned"
+  },
+  {
+    "id": "DP-093",
+    "category": "Gamifikácia",
+    "name": "Školenie",
+    "status": "planned"
+  },
+  {
+    "id": "DP-094",
+    "category": "Gamifikácia",
+    "name": "Vernostná hra",
+    "status": "planned"
+  },
+  {
+    "id": "DP-095",
+    "category": "Gamifikácia",
+    "name": "Vzdelávanie",
+    "status": "planned"
+  },
+  {
+    "id": "DP-096",
+    "category": "Multimédiá",
+    "name": "Fotografie",
+    "status": "planned"
+  },
+  {
+    "id": "DP-097",
+    "category": "Multimédiá",
+    "name": "Video",
+    "status": "planned"
+  },
+  {
+    "id": "DP-098",
+    "category": "Multimédiá",
+    "name": "Animácia",
+    "status": "planned"
+  },
+  {
+    "id": "DP-099",
+    "category": "Multimédiá",
+    "name": "QR",
+    "status": "planned"
+  },
+  {
+    "id": "DP-100",
+    "category": "Multimédiá",
+    "name": "Dokumenty",
+    "status": "planned"
+  }
+];
