@@ -460,7 +460,8 @@ window.DP_CATALOG = [
     "id": "DP-067",
     "category": "AR/VR",
     "name": "Prehliadka",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/virtual-tour.html"
   },
   {
     "id": "DP-068",
