@@ -264,7 +264,8 @@ window.DP_CATALOG = [
     "id": "DP-039",
     "category": "Predaj",
     "name": "Vernosť",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/loyalty.html"
   },
   {
     "id": "DP-040",
