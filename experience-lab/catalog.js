@@ -173,7 +173,8 @@ window.DP_CATALOG = [
     "id": "DP-026",
     "category": "Konfigurátory",
     "name": "Kuchyňa",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/kitchen.html"
   },
   {
     "id": "DP-027",
