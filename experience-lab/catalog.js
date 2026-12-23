@@ -222,7 +222,8 @@ window.DP_CATALOG = [
     "id": "DP-033",
     "category": "Personalizácia",
     "name": "Gravírovanie",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/engraving.html"
   },
   {
     "id": "DP-034",
