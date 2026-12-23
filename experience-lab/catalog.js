@@ -194,7 +194,8 @@ window.DP_CATALOG = [
     "id": "DP-029",
     "category": "Konfigurátory",
     "name": "Okná",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/window.html"
   },
   {
     "id": "DP-030",
