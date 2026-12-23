@@ -33,31 +33,36 @@ window.DP_CATALOG = [
     "id": "DP-006",
     "category": "Animácie",
     "name": "3D logo",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/motion.html?id=DP-006"
   },
   {
     "id": "DP-007",
     "category": "Animácie",
     "name": "Častice",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/motion.html?id=DP-007"
   },
   {
     "id": "DP-008",
     "category": "Animácie",
     "name": "Tekutý kov",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/motion.html?id=DP-008"
   },
   {
     "id": "DP-009",
     "category": "Animácie",
     "name": "Scrollytelling",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/motion.html?id=DP-009"
   },
   {
     "id": "DP-010",
     "category": "Animácie",
     "name": "Filmové intro",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/motion.html?id=DP-010"
   },
   {
     "id": "DP-011",
