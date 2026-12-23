@@ -425,7 +425,8 @@ window.DP_CATALOG = [
     "id": "DP-062",
     "category": "AI",
     "name": "Dokumenty",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/document-analysis.html"
   },
   {
     "id": "DP-063",
