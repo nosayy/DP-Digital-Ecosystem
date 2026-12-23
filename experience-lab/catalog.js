@@ -236,7 +236,8 @@ window.DP_CATALOG = [
     "id": "DP-035",
     "category": "Personalizácia",
     "name": "Darčeky",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/gift.html"
   },
   {
     "id": "DP-036",
