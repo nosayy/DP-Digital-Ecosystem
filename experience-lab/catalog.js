@@ -495,7 +495,8 @@ window.DP_CATALOG = [
     "id": "DP-072",
     "category": "Editory",
     "name": "Záhrada editor",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/garden-editor.html"
   },
   {
     "id": "DP-073",
