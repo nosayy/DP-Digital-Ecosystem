@@ -123,31 +123,36 @@ window.DP_CATALOG = [
     "id": "DP-021",
     "category": "Kalkulačky",
     "name": "Oplotenie",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/calculators.html?id=DP-021"
   },
   {
     "id": "DP-022",
     "category": "Kalkulačky",
     "name": "Terasa",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/calculators.html?id=DP-022"
   },
   {
     "id": "DP-023",
     "category": "Kalkulačky",
     "name": "Solár",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/calculators.html?id=DP-023"
   },
   {
     "id": "DP-024",
     "category": "Kalkulačky",
     "name": "Stavba",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/calculators.html?id=DP-024"
   },
   {
     "id": "DP-025",
     "category": "Kalkulačky",
     "name": "Cenová ponuka",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/calculators.html?id=DP-025"
   },
   {
     "id": "DP-026",
