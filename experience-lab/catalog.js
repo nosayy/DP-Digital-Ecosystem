@@ -439,7 +439,8 @@ window.DP_CATALOG = [
     "id": "DP-064",
     "category": "AI",
     "name": "Obraz",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/image-analysis.html"
   },
   {
     "id": "DP-065",
