@@ -117,7 +117,8 @@ window.DP_CATALOG = [
     "id": "DP-018",
     "category": "Interaktívna grafika",
     "name": "Časová os",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/journey.html"
   },
   {
     "id": "DP-019",
