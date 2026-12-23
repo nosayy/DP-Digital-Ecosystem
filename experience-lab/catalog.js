@@ -271,7 +271,8 @@ window.DP_CATALOG = [
     "id": "DP-040",
     "category": "Predaj",
     "name": "Košík",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/smart-cart.html"
   },
   {
     "id": "DP-041",
