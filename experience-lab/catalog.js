@@ -124,7 +124,8 @@ window.DP_CATALOG = [
     "id": "DP-019",
     "category": "Interaktívna grafika",
     "name": "Infografika",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/data-experience.html"
   },
   {
     "id": "DP-020",
