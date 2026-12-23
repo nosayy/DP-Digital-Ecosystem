@@ -201,7 +201,8 @@ window.DP_CATALOG = [
     "id": "DP-030",
     "category": "Konfigurátory",
     "name": "Záhrada",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/garden.html"
   },
   {
     "id": "DP-031",
