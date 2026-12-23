@@ -411,7 +411,8 @@ window.DP_CATALOG = [
     "id": "DP-060",
     "category": "Dashboardy",
     "name": "Ziskovosť",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/profitability.html"
   },
   {
     "id": "DP-061",
