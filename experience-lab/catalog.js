@@ -229,7 +229,8 @@ window.DP_CATALOG = [
     "id": "DP-034",
     "category": "Personalizácia",
     "name": "Pozvánky",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/invitation.html"
   },
   {
     "id": "DP-035",
