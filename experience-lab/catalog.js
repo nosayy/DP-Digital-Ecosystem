@@ -306,7 +306,8 @@ window.DP_CATALOG = [
     "id": "DP-045",
     "category": "CRM",
     "name": "Komunikácia",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/communication.html"
   },
   {
     "id": "DP-046",
