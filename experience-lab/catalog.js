@@ -488,7 +488,8 @@ window.DP_CATALOG = [
     "id": "DP-071",
     "category": "Editory",
     "name": "Pôdorys",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/floorplan-editor.html"
   },
   {
     "id": "DP-072",
