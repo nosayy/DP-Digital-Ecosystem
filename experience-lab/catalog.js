@@ -453,7 +453,8 @@ window.DP_CATALOG = [
     "id": "DP-066",
     "category": "AR/VR",
     "name": "Nábytok AR",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/furniture-preview.html"
   },
   {
     "id": "DP-067",
