@@ -474,7 +474,8 @@ window.DP_CATALOG = [
     "id": "DP-069",
     "category": "AR/VR",
     "name": "Showroom VR",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/virtual-showroom.html"
   },
   {
     "id": "DP-070",
