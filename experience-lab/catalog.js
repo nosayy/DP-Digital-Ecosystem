@@ -180,7 +180,8 @@ window.DP_CATALOG = [
     "id": "DP-027",
     "category": "Konfigurátory",
     "name": "Nábytok",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/furniture.html"
   },
   {
     "id": "DP-028",
