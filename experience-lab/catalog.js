@@ -110,7 +110,8 @@ window.DP_CATALOG = [
     "id": "DP-017",
     "category": "Interaktívna grafika",
     "name": "Mapa",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/atlas.html"
   },
   {
     "id": "DP-018",
