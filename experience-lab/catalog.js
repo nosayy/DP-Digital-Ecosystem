@@ -96,7 +96,8 @@ window.DP_CATALOG = [
     "id": "DP-015",
     "category": "3D",
     "name": "Budova",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/architecture.html"
   },
   {
     "id": "DP-016",
