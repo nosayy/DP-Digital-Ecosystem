@@ -404,7 +404,8 @@ window.DP_CATALOG = [
     "id": "DP-059",
     "category": "Dashboardy",
     "name": "Návštevnosť",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/traffic.html"
   },
   {
     "id": "DP-060",
