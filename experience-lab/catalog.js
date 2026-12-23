@@ -348,7 +348,8 @@ window.DP_CATALOG = [
     "id": "DP-051",
     "category": "Automatizácia",
     "name": "PDF",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/documents.html"
   },
   {
     "id": "DP-052",
