@@ -467,7 +467,8 @@ window.DP_CATALOG = [
     "id": "DP-068",
     "category": "AR/VR",
     "name": "Produkt AR",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/product-preview.html"
   },
   {
     "id": "DP-069",
