@@ -432,7 +432,8 @@ window.DP_CATALOG = [
     "id": "DP-063",
     "category": "AI",
     "name": "Hlas",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/voice-assistant.html"
   },
   {
     "id": "DP-064",
