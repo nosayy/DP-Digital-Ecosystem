@@ -102,7 +102,8 @@ window.DP_CATALOG = [
     "id": "DP-016",
     "category": "Interaktívna grafika",
     "name": "Pred a po",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/transform.html"
   },
   {
     "id": "DP-017",
