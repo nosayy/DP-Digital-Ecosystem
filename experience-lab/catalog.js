@@ -243,7 +243,8 @@ window.DP_CATALOG = [
     "id": "DP-036",
     "category": "Predaj",
     "name": "Katalóg",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/smart-catalog.html"
   },
   {
     "id": "DP-037",
