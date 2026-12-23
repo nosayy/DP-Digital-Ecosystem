@@ -369,7 +369,8 @@ window.DP_CATALOG = [
     "id": "DP-054",
     "category": "Automatizácia",
     "name": "Schvaľovanie",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/approvals.html"
   },
   {
     "id": "DP-055",
