@@ -418,7 +418,8 @@ window.DP_CATALOG = [
     "id": "DP-061",
     "category": "AI",
     "name": "Chatbot",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/chatbot.html"
   },
   {
     "id": "DP-062",
