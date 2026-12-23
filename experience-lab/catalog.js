@@ -208,7 +208,8 @@ window.DP_CATALOG = [
     "id": "DP-031",
     "category": "Personalizácia",
     "name": "Plyšáky",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/plush.html"
   },
   {
     "id": "DP-032",
