@@ -215,7 +215,8 @@ window.DP_CATALOG = [
     "id": "DP-032",
     "category": "Personalizácia",
     "name": "Tričká",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/textile.html"
   },
   {
     "id": "DP-033",
