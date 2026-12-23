@@ -187,7 +187,8 @@ window.DP_CATALOG = [
     "id": "DP-028",
     "category": "Konfigurátory",
     "name": "Auto",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/automotive.html"
   },
   {
     "id": "DP-029",
