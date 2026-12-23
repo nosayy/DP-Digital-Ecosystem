@@ -446,7 +446,8 @@ window.DP_CATALOG = [
     "id": "DP-065",
     "category": "AI",
     "name": "Odporúčania AI",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/service-advisor.html"
   },
   {
     "id": "DP-066",
