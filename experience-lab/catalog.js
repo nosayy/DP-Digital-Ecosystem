@@ -320,7 +320,8 @@ window.DP_CATALOG = [
     "id": "DP-047",
     "category": "Interné nástroje",
     "name": "Majetok",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/assets.html"
   },
   {
     "id": "DP-048",
