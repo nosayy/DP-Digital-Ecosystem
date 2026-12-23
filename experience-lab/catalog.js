@@ -81,7 +81,8 @@ window.DP_CATALOG = [
     "id": "DP-013",
     "category": "3D",
     "name": "Automobil",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/auto.html"
   },
   {
     "id": "DP-014",
