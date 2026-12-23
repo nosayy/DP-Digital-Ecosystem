@@ -376,7 +376,8 @@ window.DP_CATALOG = [
     "id": "DP-055",
     "category": "Automatizácia",
     "name": "Reporty",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/reports.html"
   },
   {
     "id": "DP-056",
