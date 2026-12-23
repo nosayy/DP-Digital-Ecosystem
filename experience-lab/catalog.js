@@ -68,7 +68,8 @@ window.DP_CATALOG = [
     "id": "DP-011",
     "category": "3D",
     "name": "Showroom",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/interior.html"
   },
   {
     "id": "DP-012",
