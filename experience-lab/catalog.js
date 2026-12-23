@@ -74,7 +74,8 @@ window.DP_CATALOG = [
     "id": "DP-012",
     "category": "3D",
     "name": "Pergola",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/pergola.html"
   },
   {
     "id": "DP-013",
