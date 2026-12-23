@@ -250,7 +250,8 @@ window.DP_CATALOG = [
     "id": "DP-037",
     "category": "Predaj",
     "name": "Porovnanie",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/compare.html"
   },
   {
     "id": "DP-038",
