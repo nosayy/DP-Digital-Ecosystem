@@ -355,7 +355,8 @@ window.DP_CATALOG = [
     "id": "DP-052",
     "category": "Automatizácia",
     "name": "Email",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/email-flow.html"
   },
   {
     "id": "DP-053",
