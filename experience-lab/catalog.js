@@ -131,7 +131,8 @@ window.DP_CATALOG = [
     "id": "DP-020",
     "category": "Interaktívna grafika",
     "name": "Diagram",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/smart-flow.html"
   },
   {
     "id": "DP-021",
