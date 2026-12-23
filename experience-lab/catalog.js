@@ -313,7 +313,8 @@ window.DP_CATALOG = [
     "id": "DP-046",
     "category": "Interné nástroje",
     "name": "Sklad",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/inventory.html"
   },
   {
     "id": "DP-047",
