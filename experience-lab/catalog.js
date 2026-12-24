@@ -516,7 +516,8 @@ window.DP_CATALOG = [
     "id": "DP-075",
     "category": "Editory",
     "name": "Web editor",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/web-editor.html"
   },
   {
     "id": "DP-076",
