@@ -1,0 +1,28 @@
+# DP Digital — QA a backlog profesionalizácie
+Stav 24.12.2026. Vývojová vetva; nie release approval.
+## Overené
+- Katalóg: 100 unikátnych ready ID, 92 unikátnych HTML ciest; všetky URL spĺňajú rozšírený lokálny formát.
+- DP-001–050: príslušné HTML a JS existujú, viewport prítomný, bez priameho priradenia innerHTML v kontrolovaných JS. Nejde o E2E ani úplný bezpečnostný audit.
+- DP-081/082: spoločný worker, commit 8d90876; offline test pending.
+- PR #2: bezpečné vnorené cesty, commit 0766355; 8/8 testov regexu, integrácia pending.
+## Backlog (návrhy, nie potvrdené chyby)
+- DP-001–005: vizuálna QA, formuláre, mobil, navigácia, klávesnica.
+- DP-006–010: individuálne animácie, reduced motion, výkon.
+- DP-011–015: preveriť skutočnú 3D funkcionalitu; v kontrolovaných JS bez WebGL/Three.js. Vylepšiť vizualizácie.
+- DP-016–020: grafická kvalita, ovládanie, reduced motion podľa potreby.
+- DP-021: panely, stĺpiky, brány, montáž.
+- DP-022: dosky, podklad, spojovací materiál.
+- DP-023: spotreba, výroba, návratnosť s explicitnými predpokladmi.
+- DP-024: materiály, práca, etapy.
+- DP-025: položky, zľavy, DPH, PDF.
+- DP-026–030: individuálna obchodná logika, vizuálne náhľady, validácia.
+- DP-031: realistický živý náhľad; DP-032: vlastná grafika; DP-033: materiály a fonty; DP-034: vizuálny editor; DP-035: konfigurácia balenia.
+- DP-036: filtre; DP-037: detailné porovnanie; DP-038: rozšírené pravidlá; DP-039: odmeny a úrovne; DP-040: trvalý košík a odporúčania.
+- DP-041–045: preveriť prepojenie klientov, kontaktov, zákaziek, pipeline a komunikácie; export/backup, duplicity, validácia.
+- DP-046–050: preveriť konzistenciu skladu, majetku, dochádzky, úloh a výroby; export/backup, hraničné prípady. Všetkých desať DP-041–050 používa localStorage; export detegovaný v DP-041/043.
+## Ďalšie kroky
+- [ ] Statická dostupnosť DP-051–100.
+- [ ] Testovacie prostredie (schválenie publikácie).
+- [ ] Funkčné, mobilné, prístupnostné, bezpečnostné a výkonnostné testy všetkých modulov.
+- [ ] Prioritné opravy a regresie; integrácia PR #1–3 po schválení.
+- [ ] Release audit, bez predstierania QA skóre alebo produkčnej pripravenosti.
