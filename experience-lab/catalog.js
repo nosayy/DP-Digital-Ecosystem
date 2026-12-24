@@ -530,7 +530,8 @@ window.DP_CATALOG = [
     "id": "DP-077",
     "category": "Simulácie",
     "name": "Voda",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/water-simulation.html"
   },
   {
     "id": "DP-078",
