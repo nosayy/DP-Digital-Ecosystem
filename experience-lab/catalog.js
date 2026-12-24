@@ -509,7 +509,8 @@ window.DP_CATALOG = [
     "id": "DP-074",
     "category": "Editory",
     "name": "3D návrh",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/3d-editor.html"
   },
   {
     "id": "DP-075",
