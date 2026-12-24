@@ -537,7 +537,8 @@ window.DP_CATALOG = [
     "id": "DP-078",
     "category": "Simulácie",
     "name": "Mechanizmy",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/gear-simulation.html"
   },
   {
     "id": "DP-079",
