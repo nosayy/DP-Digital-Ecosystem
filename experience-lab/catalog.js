@@ -3,7 +3,8 @@ window.DP_CATALOG = [
     "id": "DP-001",
     "category": "Prémiové weby",
     "name": "Firemný web",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/premium-company.html"
   },
   {
     "id": "DP-002",
