@@ -2,7 +2,7 @@
 Stav 24.12.2026. Vývojová vetva; nie release approval.
 ## Overené
 - Katalóg: 100 unikátnych ready ID, 92 unikátnych HTML ciest; všetky URL spĺňajú rozšírený lokálny formát.
-- DP-001–050: príslušné HTML a JS existujú, viewport prítomný, bez priameho priradenia innerHTML v kontrolovaných JS. Nejde o E2E ani úplný bezpečnostný audit.
+- DP-001–060: príslušné HTML a JS existujú, viewport prítomný, bez priameho priradenia innerHTML v kontrolovaných JS. Nejde o E2E ani úplný bezpečnostný audit.
 - DP-081/082: spoločný worker, commit 8d90876; offline test pending.
 - PR #2: bezpečné vnorené cesty, commit 0766355; 8/8 testov regexu, integrácia pending.
 ## Backlog (návrhy, nie potvrdené chyby)
@@ -20,8 +20,19 @@ Stav 24.12.2026. Vývojová vetva; nie release approval.
 - DP-036: filtre; DP-037: detailné porovnanie; DP-038: rozšírené pravidlá; DP-039: odmeny a úrovne; DP-040: trvalý košík a odporúčania.
 - DP-041–045: preveriť prepojenie klientov, kontaktov, zákaziek, pipeline a komunikácie; export/backup, duplicity, validácia.
 - DP-046–050: preveriť konzistenciu skladu, majetku, dochádzky, úloh a výroby; export/backup, hraničné prípady. Všetkých desať DP-041–050 používa localStorage; export detegovaný v DP-041/043.
+- DP-051: rozšíriť šablóny dokumentov, overiť tlač/PDF.
+- DP-052: vizuálny workflow, validácia, história simulovaných odoslaní; žiadne reálne odosielanie.
+- DP-053: stavový automat objednávok, chybové stavy a opakovanie.
+- DP-054: schvaľovacie roly, história a zamietnutie (simulované).
+- DP-055: filtre, plánovanie simulovaných reportov a export.
+- DP-056: časové filtre, porovnanie období a export.
+- DP-057: kategórie nákladov, rozpočet vs. skutočnosť.
+- DP-058: kapacita, prestoje, kvalita a definície metrík.
+- DP-059: zdroje návštevnosti, konverzie a časové filtre.
+- DP-060: marža, bod zvratu, scenáre a validácia nulových tržieb.
+- DP-051–060: všetkých 20 HTML/JS súborov existuje; viewport prítomný, bez priameho innerHTML, bez detegovaného fetch/XHR alebo localStorage v príslušných JS. Export/tlač detegované v 051,055,057–060. Ide o statické zistenia, nie dôkaz funkčnosti; návrhy vyššie preveriť pred implementáciou.
 ## Ďalšie kroky
-- [ ] Statická dostupnosť DP-051–100.
+- [ ] Statická dostupnosť DP-061–100.
 - [ ] Testovacie prostredie (schválenie publikácie).
 - [ ] Funkčné, mobilné, prístupnostné, bezpečnostné a výkonnostné testy všetkých modulov.
 - [ ] Prioritné opravy a regresie; integrácia PR #1–3 po schválení.
