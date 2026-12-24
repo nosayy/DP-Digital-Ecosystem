@@ -663,7 +663,8 @@ window.DP_CATALOG = [
     "id": "DP-096",
     "category": "Multimédiá",
     "name": "Fotografie",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/photo-studio.html"
   },
   {
     "id": "DP-097",
