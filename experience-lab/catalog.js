@@ -572,7 +572,8 @@ window.DP_CATALOG = [
     "id": "DP-083",
     "category": "PWA",
     "name": "Úlohy PWA",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/tasks/index.html"
   },
   {
     "id": "DP-084",
