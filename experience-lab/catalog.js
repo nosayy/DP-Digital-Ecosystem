@@ -558,7 +558,8 @@ window.DP_CATALOG = [
     "id": "DP-081",
     "category": "PWA",
     "name": "Offline poznámky",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/offline-notes.html"
   },
   {
     "id": "DP-082",
