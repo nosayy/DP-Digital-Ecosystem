@@ -2,7 +2,7 @@
 Stav 24.12.2026. Vývojová vetva; nie release approval.
 ## Overené
 - Katalóg: 100 unikátnych ready ID, 92 unikátnych HTML ciest; všetky URL spĺňajú rozšírený lokálny formát.
-- DP-001–060: príslušné HTML a JS existujú, viewport prítomný, bez priameho priradenia innerHTML v kontrolovaných JS. Nejde o E2E ani úplný bezpečnostný audit.
+- DP-001–070: príslušné HTML a JS existujú, viewport prítomný, bez priameho priradenia innerHTML v kontrolovaných JS. Nejde o E2E ani úplný bezpečnostný audit.
 - DP-081/082: spoločný worker, commit 8d90876; offline test pending.
 - PR #2: bezpečné vnorené cesty, commit 0766355; 8/8 testov regexu, integrácia pending.
 ## Backlog (návrhy, nie potvrdené chyby)
@@ -31,8 +31,17 @@ Stav 24.12.2026. Vývojová vetva; nie release approval.
 - DP-059: zdroje návštevnosti, konverzie a časové filtre.
 - DP-060: marža, bod zvratu, scenáre a validácia nulových tržieb.
 - DP-051–060: všetkých 20 HTML/JS súborov existuje; viewport prítomný, bez priameho innerHTML, bez detegovaného fetch/XHR alebo localStorage v príslušných JS. Export/tlač detegované v 051,055,057–060. Ide o statické zistenia, nie dôkaz funkčnosti; návrhy vyššie preveriť pred implementáciou.
+- DP-061: pravidlový chatbot, rozšíriť znalostné pravidlá a fallback; neoznačovať ako LLM.
+- DP-062: regex extrakcia, preveriť prázdny vstup a zastarané výsledky; rozšíriť lokálnu analýzu.
+- DP-063: lokálna slovenská syntéza reči, test dostupnosti hlasov, stop a fallback; nejde o hlasové rozpoznávanie.
+- DP-064: pixelová analýza, preveriť limity obrázkov a transparentnosť; nejde o sémantické rozpoznávanie.
+- DP-065: pravidlové odporúčanie služieb, vysvetliteľnosť skóre.
+- DP-066/068: SVG náhľad, nie skutočné AR; preveriť WebXR alebo kamerový režim s povolením a fallbackom.
+- DP-067/069: SVG prehliadky, nie headset VR; rozšíriť priestorovú navigáciu, prípadne WebXR s fallbackom.
+- DP-070: prezentácia, rozšíriť navigáciu, klávesnicu a export.
+- DP-061–070: 20 súborov existuje, viewport prítomný, bez priameho innerHTML a detegovaného fetch/XHR; bez WebXR či getUserMedia v kontrolovaných JS. Označenia AI/AR/VR musia zodpovedať reálnej funkcionalite. Všetky návrhy preveriť pred implementáciou.
 ## Ďalšie kroky
-- [ ] Statická dostupnosť DP-061–100.
+- [ ] Statická dostupnosť DP-071–100.
 - [ ] Testovacie prostredie (schválenie publikácie).
 - [ ] Funkčné, mobilné, prístupnostné, bezpečnostné a výkonnostné testy všetkých modulov.
 - [ ] Prioritné opravy a regresie; integrácia PR #1–3 po schválení.
