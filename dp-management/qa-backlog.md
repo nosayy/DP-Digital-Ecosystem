@@ -2,7 +2,7 @@
 Stav 24.12.2026. Vývojová vetva; nie release approval.
 ## Overené
 - Katalóg: 100 unikátnych ready ID, 92 unikátnych HTML ciest; všetky URL spĺňajú rozšírený lokálny formát.
-- DP-001–070: príslušné HTML a JS existujú, viewport prítomný, bez priameho priradenia innerHTML v kontrolovaných JS. Nejde o E2E ani úplný bezpečnostný audit.
+- DP-001–080: príslušné HTML a JS existujú, viewport prítomný, bez priameho priradenia innerHTML v kontrolovaných JS. Nejde o E2E ani úplný bezpečnostný audit.
 - DP-081/082: spoločný worker, commit 8d90876; offline test pending.
 - PR #2: bezpečné vnorené cesty, commit 0766355; 8/8 testov regexu, integrácia pending.
 ## Backlog (návrhy, nie potvrdené chyby)
@@ -40,8 +40,19 @@ Stav 24.12.2026. Vývojová vetva; nie release approval.
 - DP-067/069: SVG prehliadky, nie headset VR; rozšíriť priestorovú navigáciu, prípadne WebXR s fallbackom.
 - DP-070: prezentácia, rozšíriť navigáciu, klávesnicu a export.
 - DP-061–070: 20 súborov existuje, viewport prítomný, bez priameho innerHTML a detegovaného fetch/XHR; bez WebXR či getUserMedia v kontrolovaných JS. Označenia AI/AR/VR musia zodpovedať reálnej funkcionalite. Všetky návrhy preveriť pred implementáciou.
+- DP-071: pôdorys má kontrolu hraníc a prekrytia; preveriť presúvanie, mierku, uloženie a export.
+- DP-072: záhrada má mriežku a históriu; rozšíriť rozmery, paletu, uloženie a export.
+- DP-073: SVG vrstvy a export; preveriť výber, úpravu vrstiev, undo/redo a import.
+- DP-074: projekcia 3D kvádra; rozšíriť viac objektov, kameru a uloženie scény.
+- DP-075: DOM náhľad a export; rozšíriť komponenty, responzívne režimy, bezpečný export.
+- DP-076: preveriť jednotky a spoločnú mierku grafov; doplniť časový model a predpoklady.
+- DP-077: spoločná mierka stále v PR #3 vetve; oprava v PR #1, integrovať po schválení a regresii.
+- DP-078: individuálne mierky implementované; preveriť fyzikálne vzťahy a hranice.
+- DP-079: ustálený výrobný model; preveriť kapacitu, prestoje, odpad a optimalizáciu.
+- DP-080: balistický model bez odporu vzduchu; preveriť analytické výsledky, animáciu a reduced motion.
+- DP-071–080: 20 súborov existuje, viewport prítomný, bez priameho innerHTML a detegovaného localStorage. Export detegovaný v 073/075. Návrhy nie sú potvrdené chyby okrem uvedenej neintegrovanej opravy.
 ## Ďalšie kroky
-- [ ] Statická dostupnosť DP-071–100.
+- [ ] Statická dostupnosť DP-081–100.
 - [ ] Testovacie prostredie (schválenie publikácie).
 - [ ] Funkčné, mobilné, prístupnostné, bezpečnostné a výkonnostné testy všetkých modulov.
 - [ ] Prioritné opravy a regresie; integrácia PR #1–3 po schválení.
