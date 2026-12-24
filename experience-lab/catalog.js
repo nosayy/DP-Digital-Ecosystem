@@ -24,7 +24,8 @@ window.DP_CATALOG = [
     "id": "DP-004",
     "category": "Prémiové weby",
     "name": "E-shop",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/premium-shop.html"
   },
   {
     "id": "DP-005",
