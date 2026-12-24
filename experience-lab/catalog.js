@@ -677,7 +677,8 @@ window.DP_CATALOG = [
     "id": "DP-098",
     "category": "Multimédiá",
     "name": "Animácia",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/animation-studio.html"
   },
   {
     "id": "DP-099",
