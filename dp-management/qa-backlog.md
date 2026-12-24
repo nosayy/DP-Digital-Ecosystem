@@ -2,7 +2,7 @@
 Stav 24.12.2026. Vývojová vetva; nie release approval.
 ## Overené
 - Katalóg: 100 unikátnych ready ID, 92 unikátnych HTML ciest; všetky URL spĺňajú rozšírený lokálny formát.
-- DP-001–090: príslušné HTML a JS existujú, viewport prítomný, bez priameho priradenia innerHTML v kontrolovaných JS. Nejde o E2E ani úplný bezpečnostný audit.
+- DP-001–100: príslušné HTML a JS existujú, viewport prítomný, bez priameho priradenia innerHTML v kontrolovaných JS. Nejde o E2E ani úplný bezpečnostný audit.
 - DP-081/082: spoločný worker, commit 8d90876; offline test pending.
 - PR #2: bezpečné vnorené cesty, commit 0766355; 8/8 testov regexu, integrácia pending.
 ## Backlog (návrhy, nie potvrdené chyby)
@@ -59,8 +59,19 @@ Stav 24.12.2026. Vývojová vetva; nie release approval.
 - DP-089: reštaurácia — kapacita stolov, intervaly a storno.
 - DP-090: služby — presun termínu, cestovná rezerva a kolízie.
 - DP-081–090: 20 HTML/JS súborov a 9 kontrolovaných manifestov/workerov existuje; všetkých 10 app skriptov používa localStorage, bez priameho innerHTML a detegovaného fetch/XHR. Rezervácie sú lokálne simulácie, nie zdieľaný rezervačný backend. Overiť súbeh kariet, časové pásma a validáciu dát. PWA inštalácia a offline funkčnosť neoverené v prehliadači.
+- DP-091: preveriť náhodné poradie, skóre, reset; rozšíriť banku otázok.
+- DP-092: preveriť časovač, dotyk, prerušenie a lokálny rebríček.
+- DP-093: rozšíriť scenáre, preveriť postup a opakovanie školenia.
+- DP-094: preveriť účtovanie bodov, hranice úrovní a odmeny.
+- DP-095: preveriť učenie, opakovanie a uložený progres.
+- DP-096: preveriť formáty, pamäť, orientáciu a PNG export.
+- DP-097: preveriť prehrávanie a časové hranice; export časového rozsahu nie je export zostrihaného videa.
+- DP-098: preveriť animáciu, scrub, CSS export a reduced motion.
+- DP-099: nezávisle dekódovať QR, preveriť hranicu 17 ASCII bajtov; rozšírenie formátov až po regresii.
+- DP-100: preveriť tlač/PDF, import/export a obnovu dokumentu; PDF cez tlač prehliadača.
+- DP-091–100: všetkých 20 HTML/JS súborov existuje, viewport prítomný, bez priameho innerHTML a detegovaného fetch/XHR; localStorage v 091–095 a 100, export v 096–100. Dynamické testy pending.
 ## Ďalšie kroky
-- [ ] Statická dostupnosť DP-091–100.
+- [x] Statická dostupnosť DP-001–100 (92 unikátnych HTML a príslušné JS; nie E2E).
 - [ ] Testovacie prostredie (schválenie publikácie).
 - [ ] Funkčné, mobilné, prístupnostné, bezpečnostné a výkonnostné testy všetkých modulov.
 - [ ] Prioritné opravy a regresie; integrácia PR #1–3 po schválení.
