@@ -565,7 +565,8 @@ window.DP_CATALOG = [
     "id": "DP-082",
     "category": "PWA",
     "name": "Evidencia",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/offline-records.html"
   },
   {
     "id": "DP-083",
