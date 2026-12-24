@@ -10,7 +10,8 @@ window.DP_CATALOG = [
     "id": "DP-002",
     "category": "Prémiové weby",
     "name": "Reštaurácia",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/premium-restaurant.html"
   },
   {
     "id": "DP-003",
