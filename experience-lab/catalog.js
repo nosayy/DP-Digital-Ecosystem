@@ -3,31 +3,36 @@ window.DP_CATALOG = [
     "id": "DP-001",
     "category": "Prémiové weby",
     "name": "Firemný web",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/premium-company.html"
   },
   {
     "id": "DP-002",
     "category": "Prémiové weby",
     "name": "Reštaurácia",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/premium-restaurant.html"
   },
   {
     "id": "DP-003",
     "category": "Prémiové weby",
     "name": "Reality",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/premium-realty.html"
   },
   {
     "id": "DP-004",
     "category": "Prémiové weby",
     "name": "E-shop",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/premium-shop.html"
   },
   {
     "id": "DP-005",
     "category": "Prémiové weby",
     "name": "Portfólio",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/premium-portfolio.html"
   },
   {
     "id": "DP-006",
@@ -537,138 +542,161 @@ window.DP_CATALOG = [
     "id": "DP-078",
     "category": "Simulácie",
     "name": "Mechanizmy",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/gear-simulation.html"
   },
   {
     "id": "DP-079",
     "category": "Simulácie",
     "name": "Výroba simulácia",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/production-simulation.html"
   },
   {
     "id": "DP-080",
     "category": "Simulácie",
     "name": "Fyzika",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/physics-simulation.html"
   },
   {
     "id": "DP-081",
     "category": "PWA",
     "name": "Offline poznámky",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/offline-notes.html"
   },
   {
     "id": "DP-082",
     "category": "PWA",
     "name": "Evidencia",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/offline-records.html"
   },
   {
     "id": "DP-083",
     "category": "PWA",
     "name": "Úlohy PWA",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/tasks/index.html"
   },
   {
     "id": "DP-084",
     "category": "PWA",
     "name": "Sklad PWA",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/stock/index.html"
   },
   {
     "id": "DP-085",
     "category": "PWA",
     "name": "Servis",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/service/index.html"
   },
   {
     "id": "DP-086",
     "category": "Rezervácie",
     "name": "Hotel",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/hotel-booking.html"
   },
   {
     "id": "DP-087",
     "category": "Rezervácie",
     "name": "Salón",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/salon-booking.html"
   },
   {
     "id": "DP-088",
     "category": "Rezervácie",
     "name": "Autoservis",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/garage-booking.html"
   },
   {
     "id": "DP-089",
     "category": "Rezervácie",
     "name": "Reštaurácia rezervácie",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/restaurant-booking.html"
   },
   {
     "id": "DP-090",
     "category": "Rezervácie",
     "name": "Služby",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/service-booking.html"
   },
   {
     "id": "DP-091",
     "category": "Gamifikácia",
     "name": "Kvíz",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/digital-quiz.html"
   },
   {
     "id": "DP-092",
     "category": "Gamifikácia",
     "name": "Súťaž",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/skill-contest.html"
   },
   {
     "id": "DP-093",
     "category": "Gamifikácia",
     "name": "Školenie",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/staff-training.html"
   },
   {
     "id": "DP-094",
     "category": "Gamifikácia",
     "name": "Vernostná hra",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/loyalty-club.html"
   },
   {
     "id": "DP-095",
     "category": "Gamifikácia",
     "name": "Vzdelávanie",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/learning-lab.html"
   },
   {
     "id": "DP-096",
     "category": "Multimédiá",
     "name": "Fotografie",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/photo-studio.html"
   },
   {
     "id": "DP-097",
     "category": "Multimédiá",
     "name": "Video",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/video-studio.html"
   },
   {
     "id": "DP-098",
     "category": "Multimédiá",
     "name": "Animácia",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/animation-studio.html"
   },
   {
     "id": "DP-099",
     "category": "Multimédiá",
     "name": "QR",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/qr-studio.html"
   },
   {
     "id": "DP-100",
     "category": "Multimédiá",
     "name": "Dokumenty",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/document-studio.html"
   }
 ];

@@ -1,0 +1,17 @@
+{
+  "name": "DP Mobilná evidencia",
+  "short_name": "DP Evidencia",
+  "id": "./offline-records.html",
+  "start_url": "./offline-records.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "icons": [
+    {
+      "src": "offline-records-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
