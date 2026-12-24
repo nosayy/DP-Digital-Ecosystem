@@ -635,7 +635,8 @@ window.DP_CATALOG = [
     "id": "DP-092",
     "category": "Gamifikácia",
     "name": "Súťaž",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/skill-contest.html"
   },
   {
     "id": "DP-093",
