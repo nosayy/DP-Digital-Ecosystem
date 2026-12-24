@@ -600,7 +600,8 @@ window.DP_CATALOG = [
     "id": "DP-087",
     "category": "Rezervácie",
     "name": "Salón",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/salon-booking.html"
   },
   {
     "id": "DP-088",
