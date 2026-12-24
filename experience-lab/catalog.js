@@ -523,7 +523,8 @@ window.DP_CATALOG = [
     "id": "DP-076",
     "category": "Simulácie",
     "name": "Energia",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/energy-simulation.html"
   },
   {
     "id": "DP-077",
