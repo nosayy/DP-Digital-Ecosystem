@@ -502,7 +502,8 @@ window.DP_CATALOG = [
     "id": "DP-073",
     "category": "Editory",
     "name": "Grafika",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/graphic-editor.html"
   },
   {
     "id": "DP-074",
