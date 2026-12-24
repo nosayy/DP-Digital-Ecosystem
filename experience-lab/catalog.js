@@ -586,7 +586,8 @@ window.DP_CATALOG = [
     "id": "DP-085",
     "category": "PWA",
     "name": "Servis",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/service/index.html"
   },
   {
     "id": "DP-086",
