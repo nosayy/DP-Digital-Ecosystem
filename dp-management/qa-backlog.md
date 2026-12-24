@@ -2,7 +2,7 @@
 Stav 24.12.2026. Vývojová vetva; nie release approval.
 ## Overené
 - Katalóg: 100 unikátnych ready ID, 92 unikátnych HTML ciest; všetky URL spĺňajú rozšírený lokálny formát.
-- DP-001–080: príslušné HTML a JS existujú, viewport prítomný, bez priameho priradenia innerHTML v kontrolovaných JS. Nejde o E2E ani úplný bezpečnostný audit.
+- DP-001–090: príslušné HTML a JS existujú, viewport prítomný, bez priameho priradenia innerHTML v kontrolovaných JS. Nejde o E2E ani úplný bezpečnostný audit.
 - DP-081/082: spoločný worker, commit 8d90876; offline test pending.
 - PR #2: bezpečné vnorené cesty, commit 0766355; 8/8 testov regexu, integrácia pending.
 ## Backlog (návrhy, nie potvrdené chyby)
@@ -51,8 +51,16 @@ Stav 24.12.2026. Vývojová vetva; nie release approval.
 - DP-079: ustálený výrobný model; preveriť kapacitu, prestoje, odpad a optimalizáciu.
 - DP-080: balistický model bez odporu vzduchu; preveriť analytické výsledky, animáciu a reduced motion.
 - DP-071–080: 20 súborov existuje, viewport prítomný, bez priameho innerHTML a detegovaného localStorage. Export detegovaný v 073/075. Návrhy nie sú potvrdené chyby okrem uvedenej neintegrovanej opravy.
+- DP-081/082: spoločný service worker potvrdený v registráciách; overiť offline režim, aktualizáciu cache a oddelené inštalácie.
+- DP-083–085: samostatné scope a cache; overiť inštaláciu Android, offline štart, aktualizácie a obnovu údajov.
+- DP-086: hotel — hraničné dátumy, kapacita, cena a storno.
+- DP-087: salón — dĺžky služieb, zručnosti pracovníkov, prestávky a kolízie.
+- DP-088: autoservis — kapacita pracovísk, zmeny stavov, kolízie.
+- DP-089: reštaurácia — kapacita stolov, intervaly a storno.
+- DP-090: služby — presun termínu, cestovná rezerva a kolízie.
+- DP-081–090: 20 HTML/JS súborov a 9 kontrolovaných manifestov/workerov existuje; všetkých 10 app skriptov používa localStorage, bez priameho innerHTML a detegovaného fetch/XHR. Rezervácie sú lokálne simulácie, nie zdieľaný rezervačný backend. Overiť súbeh kariet, časové pásma a validáciu dát. PWA inštalácia a offline funkčnosť neoverené v prehliadači.
 ## Ďalšie kroky
-- [ ] Statická dostupnosť DP-081–100.
+- [ ] Statická dostupnosť DP-091–100.
 - [ ] Testovacie prostredie (schválenie publikácie).
 - [ ] Funkčné, mobilné, prístupnostné, bezpečnostné a výkonnostné testy všetkých modulov.
 - [ ] Prioritné opravy a regresie; integrácia PR #1–3 po schválení.
