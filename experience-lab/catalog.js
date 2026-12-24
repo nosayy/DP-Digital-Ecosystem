@@ -649,7 +649,8 @@ window.DP_CATALOG = [
     "id": "DP-094",
     "category": "Gamifikácia",
     "name": "Vernostná hra",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/loyalty-club.html"
   },
   {
     "id": "DP-095",
