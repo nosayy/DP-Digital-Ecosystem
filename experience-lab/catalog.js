@@ -691,6 +691,7 @@ window.DP_CATALOG = [
     "id": "DP-100",
     "category": "Multimédiá",
     "name": "Dokumenty",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/document-studio.html"
   }
 ];
