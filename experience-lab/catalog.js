@@ -684,7 +684,8 @@ window.DP_CATALOG = [
     "id": "DP-099",
     "category": "Multimédiá",
     "name": "QR",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/qr-studio.html"
   },
   {
     "id": "DP-100",
