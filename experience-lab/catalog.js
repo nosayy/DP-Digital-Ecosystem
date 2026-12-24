@@ -593,7 +593,8 @@ window.DP_CATALOG = [
     "id": "DP-086",
     "category": "Rezervácie",
     "name": "Hotel",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/hotel-booking.html"
   },
   {
     "id": "DP-087",
