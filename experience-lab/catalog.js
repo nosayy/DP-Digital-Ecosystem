@@ -628,7 +628,8 @@ window.DP_CATALOG = [
     "id": "DP-091",
     "category": "Gamifikácia",
     "name": "Kvíz",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/digital-quiz.html"
   },
   {
     "id": "DP-092",
