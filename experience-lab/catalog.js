@@ -614,7 +614,8 @@ window.DP_CATALOG = [
     "id": "DP-089",
     "category": "Rezervácie",
     "name": "Reštaurácia rezervácie",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/restaurant-booking.html"
   },
   {
     "id": "DP-090",
