@@ -656,7 +656,8 @@ window.DP_CATALOG = [
     "id": "DP-095",
     "category": "Gamifikácia",
     "name": "Vzdelávanie",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/learning-lab.html"
   },
   {
     "id": "DP-096",
