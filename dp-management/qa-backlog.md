@@ -76,3 +76,6 @@ Stav 24.12.2026. Vývojová vetva; nie release approval.
 - [ ] Funkčné, mobilné, prístupnostné, bezpečnostné a výkonnostné testy všetkých modulov.
 - [ ] Prioritné opravy a regresie; integrácia PR #1–3 po schválení.
 - [ ] Release audit, bez predstierania QA skóre alebo produkčnej pripravenosti.
+
+## Aktualizované smerovanie — 24.12.2026
+Používateľ potvrdil, že kalkulačky už nie sú prioritou. Navrhované poradie profesionalizácie: P0 CRM, interné podnikové nástroje, automatizácie; P1 AI, dashboardy, 3D/AR/VR; P2 PWA, rezervácie, prémiové weby, editory a simulácie; P3 kalkulačky a ostatné ukážky. Bezpečnostné a blokujúce chyby majú prednosť naprieč kategóriami. Experience Lab prezentuje komplexné digitálne riešenia, nie primárne kalkulačky. Poradie je pracovný návrh, nie schválenie nasadenia.
