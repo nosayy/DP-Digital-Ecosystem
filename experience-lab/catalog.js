@@ -642,7 +642,8 @@ window.DP_CATALOG = [
     "id": "DP-093",
     "category": "Gamifikácia",
     "name": "Školenie",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/staff-training.html"
   },
   {
     "id": "DP-094",
