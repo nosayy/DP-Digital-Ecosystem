@@ -621,7 +621,8 @@ window.DP_CATALOG = [
     "id": "DP-090",
     "category": "Rezervácie",
     "name": "Služby",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/service-booking.html"
   },
   {
     "id": "DP-091",
