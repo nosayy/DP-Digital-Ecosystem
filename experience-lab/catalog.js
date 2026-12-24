@@ -607,7 +607,8 @@ window.DP_CATALOG = [
     "id": "DP-088",
     "category": "Rezervácie",
     "name": "Autoservis",
-    "status": "planned"
+    "status": "ready",
+    "url": "demos/garage-booking.html"
   },
   {
     "id": "DP-089",
