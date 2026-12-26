@@ -421,71 +421,71 @@ window.DP_CATALOG = [
   },
   {
     "id": "DP-061",
-    "category": "AI",
-    "name": "Chatbot",
+    "category": "AI koncepty – lokálne",
+    "name": "Pravidlový chatbot",
     "status": "ready",
     "url": "demos/chatbot.html"
   },
   {
     "id": "DP-062",
-    "category": "AI",
-    "name": "Dokumenty",
+    "category": "AI koncepty – lokálne",
+    "name": "Extrakcia údajov z textu",
     "status": "ready",
     "url": "demos/document-analysis.html"
   },
   {
     "id": "DP-063",
-    "category": "AI",
-    "name": "Hlas",
+    "category": "AI koncepty – lokálne",
+    "name": "Lokálna syntéza reči",
     "status": "ready",
     "url": "demos/voice-assistant.html"
   },
   {
     "id": "DP-064",
-    "category": "AI",
-    "name": "Obraz",
+    "category": "AI koncepty – lokálne",
+    "name": "Pixelová analýza obrazu",
     "status": "ready",
     "url": "demos/image-analysis.html"
   },
   {
     "id": "DP-065",
-    "category": "AI",
-    "name": "Odporúčania AI",
+    "category": "AI koncepty – lokálne",
+    "name": "Pravidlové odporúčania",
     "status": "ready",
     "url": "demos/service-advisor.html"
   },
   {
     "id": "DP-066",
-    "category": "AR/VR",
-    "name": "Nábytok AR",
+    "category": "AR/VR koncepty – 2D",
+    "name": "2D náhľad nábytku",
     "status": "ready",
     "url": "demos/furniture-preview.html"
   },
   {
     "id": "DP-067",
-    "category": "AR/VR",
-    "name": "Prehliadka",
+    "category": "AR/VR koncepty – 2D",
+    "name": "SVG prehliadka",
     "status": "ready",
     "url": "demos/virtual-tour.html"
   },
   {
     "id": "DP-068",
-    "category": "AR/VR",
-    "name": "Produkt AR",
+    "category": "AR/VR koncepty – 2D",
+    "name": "2D náhľad produktu",
     "status": "ready",
     "url": "demos/product-preview.html"
   },
   {
     "id": "DP-069",
-    "category": "AR/VR",
-    "name": "Showroom VR",
+    "category": "AR/VR koncepty – 2D",
+    "name": "SVG showroom",
     "status": "ready",
     "url": "demos/virtual-showroom.html"
   },
   {
     "id": "DP-070",
-    "category": "AR/VR",
-    "name": "Prezentácia",
+    "category": "AR/VR koncepty – 2D",
+    "name": "Interaktívna prezentácia",
     "status": "ready",
     "url": "demos/interactive-presentation.html"
   },
